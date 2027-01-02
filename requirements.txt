@@ -6,8 +6,8 @@ canonicalwebteam.blog==7.4.3
 canonicalwebteam.templatefinder==1.0.0
 canonicalwebteam.image-template==1.10.0
 canonicalwebteam.cookie-service==2.0.1
-Flask-Caching==2.4.0
-pyyaml==6.0.3
+Flask-Caching==2.5.1
+pyyaml==6.0.5
 gunicorn[gevent]
-djlint==1.36.4
+djlint==1.56.0
 python-slugify==8.0.4

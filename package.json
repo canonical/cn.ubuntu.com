@@ -25,9 +25,9 @@
   },
   "author": "Canonical webteam",
   "devDependencies": {
-    "@babel/core": "7.29.7",
-    "@babel/preset-env": "7.29.7",
-    "autoprefixer": "10.5.0",
+    "@babel/core": "7.29.21",
+    "@babel/preset-env": "7.29.20",
+    "autoprefixer": "10.7.1",
     "babel-jest": "29.7.0",
     "babel-loader": "9.2.1",
     "chokidar-cli": "3.0.0",
@@ -39,21 +39,21 @@
     "postcss": "8.5.15",
     "postcss-cli": "10.1.0",
     "prettier": "2.8.8",
-    "sass": "1.100.0",
+    "sass": "1.109.0",
     "stylelint": "14.16.1",
     "stylelint-config-prettier": "9.0.5",
     "stylelint-config-standard-scss": "6.1.0",
     "stylelint-order": "6.0.4",
     "stylelint-prettier": "2.0.0",
     "stylelint-scss": "4.7.0",
-    "webpack": "5.107.2",
+    "webpack": "5.114.5",
     "webpack-cli": "5.1.4"
   },
   "dependencies": {
     "@canonical/cookie-policy": "3.9.0",
     "@canonical/global-nav": "3.7.3",
     "@canonical/latest-news": "^2.2.1",
-    "intl-tel-input": "24.3.5",
+    "intl-tel-input": "24.8.2",
     "vanilla-framework": "4.62.3"
   }
 }
